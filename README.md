@@ -21,3 +21,4 @@ This project demonstrates SQL Injection attacks using Damn Vulnerable Web Applic
 - DVWA
 - Apache
 - MariaDB
+- Burp Suite
